@@ -4,6 +4,9 @@
 - Swagger를 통한 API 명세서 공유
 - WebHook을 통한 push 알림
 
+![image](https://github.com/a-honey/sponsor-me-now/assets/75254185/f1ac95fb-047f-442d-bead-f8101bd5757a)
+
+
 ## 유저 시나리오
 1. 후원을 받고 싶다
 - 가입을 한다.
